@@ -15,4 +15,5 @@ Module d'intégration **Fail2ban** pour [Linux-Monitor](https://github.com/Tools
 Installez ce module directement depuis l'onglet **Modules** ou l'assistant **Setup** de Linux-Monitor.
 
 ## Licence
-MIT — Copyright © 2026 [Tools-Linux](https://github.com/Tools-Linux)
+
+Copyright © 2026 **Tools-Linux**. Distribué sous licence [MIT](LICENSE).
